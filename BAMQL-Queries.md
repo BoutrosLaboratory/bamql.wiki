@@ -1,6 +1,4 @@
 
-<H1>bamql_queries</H1>
-
 BAMQL filters SAM or BAM files using a simple query language that is more expressive than the
 <B>view</B>
 
