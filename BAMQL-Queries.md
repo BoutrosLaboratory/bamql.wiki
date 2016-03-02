@@ -1,9 +1,6 @@
 
 BAMQL filters SAM or BAM files using a simple query language that is more expressive than the
-<B>view</B>
-
-options available in
-<B><A HREF="/cgi-bin/man/man2html?1+samtools">samtools</A></B>(1).
+<B>view</B> options available in samtools.
 
 <P>
 The language consists of logical connectives, specifically and, or, not, and a ternary if, and predicates that match properties of the read. Expressions may be grouped using parentheses.
