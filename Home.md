@@ -6,7 +6,7 @@ bamql - Filter SAM/BAM files easily
 <A NAME="lbAC">&nbsp;</A>
 <H2>SYNOPSIS</H2>
 
-<code><B>bamql</B> [<B>-b</B>] [<B>-I</B>] [<B>-o </B><I>accepted_output.bam</I>] [<B>-O</B><I>rejected_output.bam</I> <B>-f</B><I>input.bam</I>{<B>-q</B><I>query.bamql</I>|<I>query</I>}</code>
+<code><B>bamql</B> [<B>-b</B>] [<B>-I</B>] [<B>-o </B><I>accepted_output.bam</I>] [<B>-O </B><I>rejected_output.bam</I>] <B>-f </B><I>input.bam </I>{<B>-q </B><I>query.bamql </I>|<I> query</I>}</code>
 
 <A NAME="lbAD">&nbsp;</A>
 <H2>DESCRIPTION</H2>
