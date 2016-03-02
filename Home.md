@@ -1,21 +1,19 @@
 bamql(1)                                   USER COMMANDS                                  bamql(1)
 
-
-
-NAME
+### NAME
        bamql - Filter SAM/BAM files easily
 
-SYNOPSIS
+### SYNOPSIS
        bamql [ -b ] [ -I ] [ -o accepted_output.bam ] [ -O rejected_output.bam ] -f input.bam { -q
        query.bamql | query }
 
-DESCRIPTION
+### DESCRIPTION
        BAMQL filters SAM or BAM files using a simple query language that is more  expressive  than
        the   view   options  available  in  samtools(1).   The  query  language  is  described  in
        bamql_queries(7).
 
 
-OPTIONS
+### OPTIONS
        -b     Opens the input as BAM format, rather than SAM format.
 
        -f input.bam
@@ -40,15 +38,15 @@ OPTIONS
               line of #!/usr/bin/bamql -q such that it can be invoked from the shell.
 
 
-EXAMPLE
+### EXAMPLE
        This extracts all the reads on chromosome 7:
 
        bamql -o chromo7.bam -b -f genome.bam 'chr(7)'
 
 
-SEE ALSO
+### SEE ALSO
        bamql-chain(1), bamql-compile(1), bamql_queries(7), samtools(1).
 
 
 
-1.0                                          Dec 2014                                     bamql(1)
+1.0                                        Dec 2014                                     bamql(1)
